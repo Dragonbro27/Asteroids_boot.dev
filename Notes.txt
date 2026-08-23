@@ -8,5 +8,6 @@ Ch3/L1 circleshape.py added
 CH3/L2 Made player appear on screen
 CH3/L3 able to turn arrow
 CH3/L4 triangle has locamotion
+CH3/L5 created groups
 
-CH4/L1
+CH4/L1 made asteroids spawn
