@@ -14,4 +14,19 @@ CH4/L1 made asteroids spawn
 CH4/L2 Collision with circles.
 CH4/L3 Stumbled on the making the ship "shoot" as it turn out you can use the tuple
 CH4/L4 Added time limiter to shot .3 sec in the constants
-CH$/L5 Shots now remove the hit asteroid and bullet
+CH5/L5 Shots now remove the hit asteroid and bullet
+CH6/L6 split the asteroids.
+
+next things to do are to add
+Add a scoring system
+Implement multiple lives and respawning -maybe not
+Add an explosion effect for the asteroids
+Add acceleration to the player movement
+Make the objects wrap around the screen instead of disappearing
+Add a background image
+Create different weapon types -def
+Make the asteroids lumpy instead of perfectly round - lumpy is best
+Make the ship have a triangular hit box instead of a circular one -yes!
+Add a shield power-up - maybe
+Add a speed power-up - fuckyes
+Add bombs that can be dropped - starfox?
