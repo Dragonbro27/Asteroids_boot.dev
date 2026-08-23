@@ -4,4 +4,9 @@ CH2/L2 logger
 CH2/L3 added in basics of game loop.
 CH2/L4 clock and fps limiter.
 
-Ch3/L1
+Ch3/L1 circleshape.py added
+CH3/L2 Made player appear on screen
+CH3/L3 able to turn arrow
+CH3/L4 triangle has locamotion
+
+CH4/L1
