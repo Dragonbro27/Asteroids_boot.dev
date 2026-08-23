@@ -11,3 +11,4 @@ CH3/L4 triangle has locamotion
 CH3/L5 created groups
 
 CH4/L1 made asteroids spawn
+CH4/L2 Collision with circles.
