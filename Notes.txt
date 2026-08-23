@@ -12,3 +12,6 @@ CH3/L5 created groups
 
 CH4/L1 made asteroids spawn
 CH4/L2 Collision with circles.
+CH4/L3 Stumbled on the making the ship "shoot" as it turn out you can use the tuple
+CH4/L4 Added time limiter to shot .3 sec in the constants
+CH$/L5 Shots now remove the hit asteroid and bullet

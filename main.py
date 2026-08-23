@@ -29,6 +29,7 @@ def main():
     rock = AsteroidField()
     player = Player(SCREEN_WIDTH/2,SCREEN_HEIGHT/2)
 
+
     while True:
         log_state()
 
@@ -45,6 +46,11 @@ def main():
                 log_event("player_hit")
                 print("Game over!")
                 sys.exit()
+            for shot in shots:
+                if shot.collides_with(item):
+                    log_event("asteroid_shot")
+                    item.split()
+                    shot.kill()
 
         for item in drawable:
             item.draw(screen)
